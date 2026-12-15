@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shallow foundations | Riwaj (Ribu) Dhakal</title>
+<meta name="description" content="A simplified procedure for estimating liquefaction-induced settlement of buildings on shallow foundations: Dr. Riwaj Dhakal's research combining volumetric, shear-induced and ejecta-related settlement in one framework.">
+
+<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/space-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<script>document.documentElement.className+=' js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <img src="../images/ubc-crest-white.png" alt="The University of British Columbia crest" width="28" height="38">
+      <span>Riwaj (Ribu) Dhakal</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../research/index.html" data-nav="research" aria-current="page">Research</a></li>
+        <li><a href="../publications.html" data-nav="publications">Publications</a></li>
+        <li><a href="../talks.html" data-nav="talks">Talks &amp; Media</a></li>
+        <li><a href="../teaching.html" data-nav="teaching">Teaching &amp; Mentoring</a></li>
+        <li><a href="../news.html" data-nav="news">News</a></li>
+        <li><a href="../resources.html" data-nav="resources">Resources</a></li>
+        <li><a href="../opportunities.html" data-nav="opportunities" class="nav-cta">Opportunities</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<header class="page-head">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="index.html">Research</a> / Shallow foundations</p>
+    <h1>Shallow foundations</h1>
+    <p class="lead">How much buildings on shallow foundations settle when the soil beneath them liquefies, and how to estimate it simply.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <figure class="hero-photo-wide">
+      <img src="../images/shallow-house-tilt.jpg" alt="Single-storey house with grey cladding that has settled and tilted on liquefied ground; a downward arrow and lines along its base mark the differential settlement, and arrows point to a crack in the wall" width="1357" height="1017">
+      <figcaption>A house that settled and tilted on liquefied ground after the 2010&ndash;2011 Christchurch earthquakes, with the differential settlement and a crack in the wall marked.<span class="credit">Photo: M. Cubrinovski (University of Canterbury)</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="settle-title">
+  <div class="wrap">
+    <h2 id="settle-title">Simplified evaluation of building settlement</h2>
+    <div class="prose" style="max-width:none">
+      <p>Liquefaction can cause large settlement and tilt of buildings on shallow foundations, as seen in Christchurch during the 2010&ndash;2011 earthquakes. This settlement comes from three mechanisms: volumetric settlement as the liquefied soil reconsolidates, shear-induced settlement from soil&ndash;structure interaction beneath the foundation, and settlement from the loss of soil as ejecta. Existing methods estimate these components separately, need careful interpretation of geotechnical, building and seismic information, and give little guidance on how to consider uncertainties in design.</p>
+    </div>
+    <figure class="figure" style="margin-top:28px">
+      <div class="wide-scroll wide-scroll--mid"><img src="../images/shallow-components.jpg" style="max-width:860px;margin:0 auto;display:block" alt="Three sketches of a footing on liquefiable ground: before the earthquake; ground settlement, as the sum of volumetric and ejecta-related settlement; and building settlement, which adds shear-induced settlement and shows differential settlement as the footing tilts" width="1658" height="667" loading="lazy"></div>
+      <figcaption><strong>Settlement components.</strong> Ground settlement (S<sub>G</sub>) is the sum of volumetric (S<sub>V</sub>) and ejecta-related (S<sub>E</sub>) settlement; building settlement (S<sub>B</sub>) adds shear-induced settlement (S<sub>SH</sub>).<span class="credit">Cubrinovski &amp; Dhakal (2025)</span></figcaption>
+    </figure>
+    <div class="prose" style="max-width:none;margin-top:32px">
+      <p>This research developed a simplified procedure that combines the three components in one framework, for use by geotechnical and structural engineers. A CPT profile is reduced to a two-layer computational model, a non-liquefiable crust over a uniform liquefiable layer, described by the thickness of the crust below the foundation, the thickness and CPT resistance of the liquefiable layer, and the bearing pressure and width of the foundation. Volumetric and shear-induced settlements are read from relationships extracted from the methods of Zhang et al. (2002) and Bray and Macedo (2017), and ejecta-related settlement from a new empirical model based on 24 well-documented free-field sites in Christchurch. Settlements are computed over a wide range of shaking intensities, with upper and lower estimates to account for uncertainty. For 1,386 analyses at 126 sites, 99% of the shear-induced and 93% of the volumetric settlement estimates were within 25&nbsp;mm of those from the full methods. Spreadsheet tools that apply the procedure are freely available on <a href="https://doi.org/10.17603/ds2-j0nj-3270">DesignSafe</a>.</p>
+      <p>At UBC, this work is being extended to the differential settlement and post-liquefaction bearing capacity of shallow foundations.</p>
+    </div>
+    <figure class="figure" style="margin-top:28px">
+      <div class="wide-scroll"><img src="../images/shallow-cpt-model.jpg" style="max-width:940px;margin:0 auto;display:block" alt="Four CPT-based profiles to 10 m depth, showing cone resistance and soil behaviour type index with a simplified profile drawn over the data, and how the crust thickness, liquefiable layer thickness and representative resistance are picked, followed by an arrow to the two-layer model with a footing" width="1835" height="1022" loading="lazy"></div>
+      <figcaption><strong>From CPT to a two-layer model.</strong> The CPT profile is simplified to find the crust thickness below the foundation (T<sub>C</sub>), the liquefiable layer thickness (T<sub>L</sub>) and its representative resistance (q<sub>c1Ncs</sub>).<span class="credit">Cubrinovski &amp; Dhakal (2025)</span></figcaption>
+    </figure>
+    <figure class="figure" style="margin-top:24px">
+      <div class="wide-scroll wide-scroll--mid"><img src="../images/shallow-settlement-pga.jpg" style="max-width:940px;margin:0 auto;display:block" alt="Two plots of settlement against peak ground acceleration from 0 to 0.7 g: (a) volumetric, shear-induced and ejecta-related settlement, each starting at a different shaking level; (b) total building and ground settlement with a shaded band between upper and lower estimates" width="1564" height="518" loading="lazy"></div>
+      <figcaption><strong>Settlement across shaking intensities.</strong> Example estimates of (a) each settlement component and (b) building and ground settlement with upper and lower estimates, against peak ground acceleration (PGA<sub>7.5</sub>).<span class="credit">Cubrinovski &amp; Dhakal (2025)</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap cols">
+    <div>
+      <h2>Publications</h2>
+      <ol class="pubs">
+        <li><span class="tag">Journal</span>Cubrinovski, M. &amp; <strong>Dhakal, R.</strong> (2025). <span class="title">Simplified Procedure for Estimating Liquefaction-Induced Settlement.</span> <span class="venue">Soil Dynamics and Earthquake Engineering</span>, 199, 109626.
+          <div class="links"><a href="https://doi.org/10.1016/j.soildyn.2025.109626">DOI</a><a href="../Papers/2025_Cubrinovski_SDEE.pdf">PDF</a></div></li>
+        <li><span class="tag">Journal</span><strong>Dhakal, R.</strong> &amp; Cubrinovski, M. (2025). <span class="title">Key Considerations for a Simplified Evaluation of Liquefaction-Induced Settlement.</span> <span class="venue">Soil Dynamics and Earthquake Engineering</span>, 199, 109669.
+          <div class="links"><a href="https://doi.org/10.1016/j.soildyn.2025.109669">DOI</a><a href="../Papers/2025_Dhakal_SDEE.pdf">PDF</a></div></li>
+        <li><span class="tag">Conference</span><strong>Dhakal, R.</strong> &amp; Cubrinovski, M. (2026). <span class="title">Assessment of Liquefaction-Induced Ground and Building Settlement.</span> <span class="venue">13th National Conference on Earthquake Engineering</span>, Portland, USA.
+          <div class="links"><a href="../Papers/2026_Dhakal_13NCEE.pdf">PDF</a></div></li>
+        <li><span class="tag">Tool</span><strong>Dhakal, R.</strong> &amp; Cubrinovski, M. (2025). <span class="title">Spreadsheet Tools for a Simplified Evaluation of Liquefaction-Induced Settlement.</span> <span class="venue">DesignSafe-CI</span>.
+          <div class="links"><a href="https://doi.org/10.17603/ds2-j0nj-3270">DOI</a></div></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Talks</h2>
+      <ol class="pubs">
+        <li><span class="tag">Talk</span>2026 &middot; 13th National Conference on Earthquake Engineering, Portland, USA &middot; <span class="title">Assessment of Liquefaction-Induced Ground and Building Settlement</span>
+          <div class="links"><a href="../Presentations/2026_13NCEE.pdf">Slides (PDF)</a></div></li>
+        <li><span class="tag">Talk</span>2026 &middot; QuakeCoRE Disciplinary Theme 1 Meeting, New Zealand &middot; <span class="title">Advancements in Assessing the Seismic Performance of Shallow Foundations</span>
+          <div class="links"><a href="../Presentations/2026_QuakeCoRE.pdf">Slides (PDF)</a></div></li>
+        <li><span class="tag">Talk</span>2026 &middot; Vancouver Geotechnical Society &middot; <span class="title">New Approaches for Simplified Evaluation of Building Settlement due to Seismic Soil Liquefaction</span>
+          <div class="links"><a href="../Presentations/2026_VGS.pdf">Slides (PDF)</a></div></li>
+        <li><span class="tag">Talk</span>2026 &middot; University of Delaware, USA &middot; <span class="title">Seismic Performance of Geotechnical Foundations during Liquefaction</span>
+          <div class="links"><a href="../Presentations/2026_University-Of-Delaware.pdf">Slides (PDF)</a></div></li>
+        <li><span class="tag">Talk</span>2026 &middot; Arcadis Canada Inc. &middot; <span class="title">Effect of Liquefaction on Foundations</span>
+          <div class="links"><a href="../Presentations/2026_Arcadis.pdf">Slides (PDF)</a></div></li>
+        <li><span class="tag">Talk</span>2025 &middot; Tonkin and Taylor Ltd., New Zealand &middot; <span class="title">Simplified Method for Estimating Liquefaction-Induced Settlement</span>
+          <div class="links"><a href="../Presentations/2025_T+T.pdf">Slides (PDF)</a></div></li>
+      </ol>
+      <h2 style="margin-top:32px">Collaborators</h2>
+      <ul class="people">
+        <li>Prof. Misko Cubrinovski, University of Canterbury</li>
+        <li>Dr. Nikolaos Ntritsos, University of Pavia</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="wrap" style="padding-bottom:56px">
+  <nav class="pager" aria-label="Research themes">
+    <a href="index.html">&larr; All research themes</a>
+    <a href="deep-foundations.html">Next: Deep foundations &rarr;</a>
+  </nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-sig" src="../images/ubc-signature-white.png" alt="The University of British Columbia" width="589" height="122">
+        <p>Dr. Riwaj (Ribu) Dhakal<br>Assistant Professor, Department of Civil Engineering<br>6250 Applied Science Lane, Vancouver, BC V6T 1Z4<br>Office: CEME 2007</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p><a href="mailto:riwaj.dhakal@ubc.ca">riwaj.dhakal@ubc.ca</a><br><a href="tel:+16048226948">+1&nbsp;(604)&nbsp;822&nbsp;6948</a></p>
+        <p>Consulting and collaboration inquiries are welcome by email.</p>
+      </div>
+      <div>
+        <h2>Profiles</h2>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?user=P74NGb4AAAAJ&amp;hl=en">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0001-8823-7130">ORCID</a></li>
+          <li><a href="https://www.researchgate.net/profile/Ribu-Dhakal">ResearchGate</a></li>
+          <li><a href="https://www.linkedin.com/in/riwaj-dhakal">LinkedIn</a></li>
+          <li><a href="https://civil.ubc.ca/riwaj-dhakal">UBC Civil Engineering profile</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>&copy; 2026 Riwaj Dhakal</span>
+      <span>Last updated 15 December 2026</span>
+    </div>
+  </div>
+</footer>
+<script src="../js/site.js" defer></script>
+</body>
+</html>
