@@ -40,6 +40,16 @@
   </div>
 </header>
 <main id="main">
+<script>
+  // Addresses ending in "/" (e.g. /publications/) are not pages on this site:
+  // reload the same address without the trailing slash.
+  (function () {
+    var p = location.pathname;
+    if (p.length > 1 && p.slice(-1) === '/') {
+      location.replace(p.replace(/\/+$/, '') + location.search + location.hash);
+    }
+  })();
+</script>
 <header class="page-head">
   <div class="wrap">
     <h1>Page not found</h1>
